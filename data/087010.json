@@ -1,5 +1,5 @@
 {
-  "updated_label": "2026.12.01 04:50",
+  "updated_label": "2026.12.01 07:06",
   "trade_date": "2026.11.30",
   "market_basis": "통합(KRX+NXT)",
   "stock": {
@@ -7,16 +7,16 @@
     "ticker": "087010",
     "market": "KOSDAQ",
     "close_by_market": {
-      "UN": 100000,
-      "J": 100000,
-      "NX": 100000
+      "UN": 99500,
+      "J": 99500,
+      "NX": 99500
     },
-    "prev_krx_close": 97500,
+    "prev_krx_close": 99500,
     "after_nxt_close": false,
-    "open": 99200,
-    "high": 102700,
-    "low": 95600,
-    "volume": 274934,
+    "open": 99500,
+    "high": 99500,
+    "low": 99500,
+    "volume": 0,
     "marketcap": null
   },
   "investors_hist": [
