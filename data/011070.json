@@ -1,5 +1,5 @@
 {
-  "updated_label": "2026.12.10 09:05",
+  "updated_label": "2026.12.10 10:39",
   "trade_date": "2026.12.09",
   "market_basis": "통합(KRX+NXT)",
   "stock": {
@@ -7,16 +7,16 @@
     "ticker": "011070",
     "market": "KOSPI",
     "close_by_market": {
-      "UN": 331500,
-      "J": 331500,
-      "NX": 332000
+      "UN": 327000,
+      "J": 327000,
+      "NX": 327000
     },
     "prev_krx_close": 307500,
     "after_nxt_close": false,
     "open": 323000,
-    "high": 332500,
+    "high": 344500,
     "low": 321500,
-    "volume": 43367,
+    "volume": 190490,
     "marketcap": null
   },
   "investors_hist": [
