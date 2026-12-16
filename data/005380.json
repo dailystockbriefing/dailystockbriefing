@@ -1,5 +1,5 @@
 {
-  "updated_label": "2026.12.16 13:18",
+  "updated_label": "2026.12.16 14:18",
   "trade_date": "2026.12.15",
   "market_basis": "통합(KRX+NXT)",
   "stock": {
@@ -9,14 +9,14 @@
     "close_by_market": {
       "UN": 265000,
       "J": 265000,
-      "NX": 265500
+      "NX": 265000
     },
     "prev_krx_close": 269000,
     "after_nxt_close": false,
     "open": 263500,
-    "high": 266000,
+    "high": 266500,
     "low": 259000,
-    "volume": 345485,
+    "volume": 390664,
     "marketcap": null
   },
   "investors_hist": [
